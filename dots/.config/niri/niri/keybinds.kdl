@@ -149,6 +149,8 @@ binds {
     XF86AudioNext allow-when-locked=true { spawn-sh "dms ipc call mpris next"; }
     XF86AudioPrev allow-when-locked=true { spawn-sh "dms ipc call mpris previous"; }
     Mod+Shift+P { spawn-sh "dms ipc call mpris playPause"; }
+    // Play/pause with Mod+Shift+middle click (Hyprland: SUPER+SHIFT+mouse:274).
+    Mod+Shift+MouseMiddle { spawn-sh "dms ipc call mpris playPause"; }
     Mod+Shift+B { spawn-sh "dms ipc call mpris previous"; }
     Mod+Shift+N { spawn-sh "dms ipc call mpris next"; }
     Mod+Shift+M { spawn-sh "dms ipc call audio mute"; }
